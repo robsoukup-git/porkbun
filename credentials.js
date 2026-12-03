@@ -1093,5 +1093,21 @@ const CREDENTIALS = [
   docs: [
     { file: "RSoukup_-_Netgear_L1_111826.pdf", label: "Certificate (PDF)", kind: "certificate", alt: "NETGEAR AV Certification Level 1 certificate of completion for Rob Soukup, November 18, 2026" }
   ]
+},
+{
+  id: "crestron-dmc-d-nvx",
+  title: "Crestron DM Certified Designer \u2013 DM NVX (DMC-D-NVX)",
+  issuer: "Crestron",
+  category: "AV over IP & Networking",
+  type: "Certification",
+  date: "2026-12-03",
+  validThrough: null,
+  credentialId: "b28f22d5-3c41-4bfa-98a6-1eed952b97de",
+  description: "Crestron Technical Institute instructor-led course certificate for DM Certified Designer \u2013 DM NVX (DMC-D-NVX), completed December 3, 2026. Signed by Christopher Sgroe, Senior Director, Global Training & Tech Documentation, Crestron Electronics, Inc.",
+  tags: ["Crestron", "DMC-D-NVX", "DM NVX", "DigitalMedia", "design"],
+  rus: null,
+  docs: [
+    { file: "RSoukup_-_Crestron_DMC-D-NVX_cert.pdf", label: "Certificate (PDF)", kind: "certificate", alt: "Crestron DM Certified Designer \u2013 DM NVX certificate of completion for Rob Soukup, December 3, 2026" }
+  ]
 }
 ];
